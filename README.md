@@ -22,10 +22,11 @@ the whole fleet. The runbooks are war stories, not checklists.
 | [modal-victoriametrics-server](https://github.com/kylebrodeur/modal-victoriametrics-server) | Single-node VictoriaMetrics, CPU only, scale to zero |
 | [modal-shared-libs](https://github.com/kylebrodeur/modal-shared-libs) | Stdlib-first shared modules, vendored into every package |
 
-There is a paid side too: a
-[Modal Production Operator Kit](https://github.com/sponsors/kylebrodeur) and a
-set of architecture services, for teams that want the work done with me
-rather than handed to them.
+There is a paid side too: two operator kits, the
+[Modal Production Operator Kit](https://github.com/sponsors/kylebrodeur) and
+the AI ECP Operator Kit, plus a set of architecture services for teams that
+want the work done with me rather than handed to them. The kits and their
+one-time and monthly options live at [kylebrodeur.xyz/kits](https://kylebrodeur.xyz/kits).
 
 ## Agent tooling
 
