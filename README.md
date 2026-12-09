@@ -3,7 +3,7 @@
 # Kyle Brodeur
 
 AI educator and systems builder at U of Digital. Builder's notes on
-[useful systems](https://kylebrodeur.xyz), published weekly with the receipts
+[useful systems](https://kylebrodeur.xyz), published with the receipts
 left in.
 
 ## The Modal Toolkit
@@ -22,29 +22,17 @@ the whole fleet. The runbooks are war stories, not checklists.
 | [modal-victoriametrics-server](https://github.com/kylebrodeur/modal-victoriametrics-server) | Single-node VictoriaMetrics, CPU only, scale to zero |
 | [modal-shared-libs](https://github.com/kylebrodeur/modal-shared-libs) | Stdlib-first shared modules, vendored into every package |
 
-There is a paid side too: two operator kits, the
-[Modal Production Operator Kit](https://github.com/sponsors/kylebrodeur) and
-the AI ECP Operator Kit, plus a set of architecture services for teams that
-want the work done with me rather than handed to them. The kits and their
-one-time and monthly options live at [kylebrodeur.xyz/kits](https://kylebrodeur.xyz/kits).
-
 ## Agent tooling
 
 Shared bash primitives for machine hygiene, an MCP server for capturing and
 analyzing browser traffic, a model router that picks the right model tier per
 turn, and a way to run a second coding agent as a persistent service.
 
-- [pi-link](https://github.com/kylebrodeur/pi-link) - a local WebSocket network
-  for coordinating Pi coding-agent terminals
-- [pi-model-router](https://github.com/kylebrodeur/pi-model-router) - an
-  intelligent per-turn model router
-
 ## Elsewhere
 
 - [kylebrodeur.xyz](https://kylebrodeur.xyz) - the index of ongoing work
 - [Builder's Notes](https://kylebrodeur.substack.com) - the writing
-- [PlantFluent](https://plantfluent.com) - plant identification and a garden
-  journal
+- [PlantFluent](https://plantfluent.com) - plant identification, market research, and pronunciation
 - [Hugging Face](https://huggingface.co/kylebrodeur) ·
   [npm](https://www.npmjs.com/~kylebrodeur) ·
   [Ollama](https://ollama.com/kylebrodeur)
